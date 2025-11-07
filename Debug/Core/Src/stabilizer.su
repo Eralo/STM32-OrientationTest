@@ -1,0 +1,4 @@
+../Core/Src/stabilizer.c:36:21:clamp1	16	static
+../Core/Src/stabilizer.c:41:21:clamp	24	static
+../Core/Src/stabilizer.c:60:13:motor_mix	64	static
+../Core/Src/stabilizer.c:79:6:stabilizer_update	104	static
